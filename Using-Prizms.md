@@ -1,0 +1,3 @@
+### What we will cover
+
+This page describes how Snoozl uses [Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms).
