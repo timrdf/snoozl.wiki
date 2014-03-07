@@ -23,6 +23,7 @@ FOAF network
 
 Wikis
 * https://www.w3.org/2001/sw/wiki/Category:Tool
+* (GitHub wikis)
 
 Formal publications
 * http://www.dblp.org/
