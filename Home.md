@@ -15,6 +15,7 @@ Email lists:
 
 * http://lists.w3.org/Archives/Public/public-prov-wg/
 * http://sourceforge.net/p/virtuoso/mailman/virtuoso-users/
+* http://www.unidata.ucar.edu/software/netcdf/mailing-lists.html
 
 FOAF network
 * (mentions projects they work on)
