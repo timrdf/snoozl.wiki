@@ -23,3 +23,10 @@ FOAF network
 
 Wikis
 * https://www.w3.org/2001/sw/wiki/Category:Tool
+
+Formal publications
+* http://www.dblp.org/
+* http://www.citeulike.org/
+* http://www.bibsonomy.org/
+* http://scholar.google.com/
+* http://academic.research.microsoft.com/
