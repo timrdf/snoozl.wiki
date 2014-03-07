@@ -18,3 +18,6 @@ Email lists:
 
 FOAF network
 * (mentions projects they work on)
+
+Wikis
+* https://www.w3.org/2001/sw/wiki/Category:Tool
