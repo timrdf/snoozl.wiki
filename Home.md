@@ -1,1 +1,17 @@
-Welcome to the snoozl wiki!
+Coding
+
+* http://github.com
+
+[Micro] Blogging
+
+* http://twitter.com
+
+Answer sites:
+
+* http://answers.yahoo.com/
+* http://stackoverflow.com/
+
+Email lists:
+
+* http://lists.w3.org/Archives/Public/public-prov-wg/
+* http://sourceforge.net/p/virtuoso/mailman/virtuoso-users/
