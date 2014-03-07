@@ -17,3 +17,4 @@ Email lists:
 * http://sourceforge.net/p/virtuoso/mailman/virtuoso-users/
 
 FOAF network
+* (mentions projects they work on)
