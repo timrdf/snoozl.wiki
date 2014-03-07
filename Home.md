@@ -15,3 +15,5 @@ Email lists:
 
 * http://lists.w3.org/Archives/Public/public-prov-wg/
 * http://sourceforge.net/p/virtuoso/mailman/virtuoso-users/
+
+FOAF network
