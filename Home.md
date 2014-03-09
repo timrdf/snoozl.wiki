@@ -2,7 +2,9 @@ What's my expertise?
 
 Coding
 
-* http://github.com
+* http://github.com, plus summary sites:
+    * (more at) https://github.com/tetherless-world/iogds/wiki/darpa-mil-open-catalog
+    * e.g. http://osrc.dfm.io/timrdf
 * https://bitbucket.org
 
 [Micro] Blogging
