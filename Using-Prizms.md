@@ -6,7 +6,7 @@ This page describes how Snoozl uses [Prizms](https://github.com/timrdf/prizms/wi
 
 According to [Installing Prizms](https://github.com/timrdf/prizms/wiki/Installing-Prizms), we need these two before we get started:
 
-* Our git repo: `?`
+* Our git repo: `https://github.com/timrdf/snoozl.git`
 * Our datahub.io entry: (none)
 
 ### Bootstrap Prizms
