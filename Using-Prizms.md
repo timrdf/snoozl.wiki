@@ -24,5 +24,5 @@ Then, following the instructions at [Installing Prizms](https://github.com/timrd
 ```
 $ prizms/bin/install.sh --help
 
-$ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user snoozl --repos ?? --upstream-ckan --our-base-uri ?? --our-source-id us --our-datahub-id
+$ opt/prizms/bin/install.sh --me http://tw.rpi.edu/instances/TimLebo --proj-user snoozl --repos https://github.com/timrdf/snoozl.git --upstream-ckan --our-base-uri http://ec2-54-193-113-202.us-west-1.compute.amazonaws.com --our-source-id us --our-datahub-id
 ```
