@@ -12,7 +12,7 @@ This page provides an overview and some interpretation / guidance for the data a
 ### Let's get to it
 
 There are five datasets:
-* "Reduced" Events has less information, so we'll skip it.
+* "Reduced" Events dataset has less information, so we'll skip it.
 * "Full" Events falls into "historical" and "daily"
     * everything before April 2013 comes in bulk; 
     * everything after comes in daily updates files.
