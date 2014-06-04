@@ -7,7 +7,7 @@ by Tim Lebo
 
 ### What we will cover
 
-This page provides an overview and some interpretation / guidance for the data available at http://gdelt.umn.edu/data.html.
+This page provides an overview and some interpretation / guidance for the data available at http://gdeltproject.org/data.html (was http://gdelt.umn.edu/data.html).
 
 ### Let's get to it
 
