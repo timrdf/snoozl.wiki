@@ -1,1 +1,3 @@
 [DataFAQs...sadi/faqt/discuss/via-hypermail](https://github.com/timrdf/DataFAQs/tree/master/services/sadi/faqt/discuss/via-hypermail) holds the source code [applied to public-prov-wg@w3.org](https://github.com/timrdf/prov-wg/wiki/public-prov-wg-mailing-list). It has since also been applied to [public-lod@w3.org](http://lists.w3.org/Archives/Public/public-lod/).
+
+Messages in http://www.infovis.org/pipermail/infovis/ are slightly different format...
