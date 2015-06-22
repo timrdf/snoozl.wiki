@@ -36,3 +36,4 @@ Formal publications
 * http://www.bibsonomy.org/
 * http://scholar.google.com/
 * http://academic.research.microsoft.com/
+* https://github.com/timrdf/ieeevis/wiki/vispubdata
